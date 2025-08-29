@@ -193,7 +193,7 @@ export default function Resume() {
           {/* Download Button */}
           <div className="text-center pt-6">
             <a
-              href="https://drive.google.com/file/d/1wR7D7UEBsEilD6SWh5vbgSBde6_SIfkh/view?usp=sharing"
+              href="https://drive.google.com/file/d/1wqtrUWfhOUA2F72bih3uog4_zNBdcB_X/view?usp=drivesdk"
               target="_blank"
               rel="noopener noreferrer"
               className="px-8 py-3 bg-blue-600 text-white font-semibold rounded-lg shadow hover:bg-blue-700 transition"
